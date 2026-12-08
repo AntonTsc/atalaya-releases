@@ -5,8 +5,8 @@
 <h1 align="center">Atalaya</h1>
 
 <p align="center">
-  <b>Vigila y controla tus servidores Linux desde Windows.</b><br>
-  Todo por SSH, sin instalar nada en el servidor.
+  <b>Monitorización y administración de servidores Linux para Windows.</b><br>
+  Conexión por SSH, sin agentes en el servidor.
 </p>
 
 <p align="center">
@@ -22,85 +22,84 @@
 <br>
 
 <p align="center">
-  <img src="assets/panel.png" width="920" alt="Panel principal de Atalaya: CPU, RAM, red, carga y almacenamiento en vivo">
+  <img src="assets/panel.png" width="920" alt="Panel principal de Atalaya">
 </p>
 
 <br>
 
-## ✦ Qué puedes hacer
+## ✦ Funciones
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>Panel en vivo</h3>
-      CPU por núcleo, RAM, red, carga, temperatura y discos al momento. Puedes elegir qué widgets ver en cada servidor.
+      <h3>Panel</h3>
+      CPU, RAM, red, carga, temperatura y almacenamiento en tiempo real.
     </td>
     <td width="33%" valign="top">
-      <h3>Historial y alertas</h3>
-      Gráficas de hasta 30 días guardadas en tu PC. Avisos cuando la CPU, la RAM o el disco se disparan, cae un contenedor o caduca un certificado.
+      <h3>Métricas y alertas</h3>
+      Historial de hasta 30 días y alertas configurables.
     </td>
     <td width="33%" valign="top">
       <h3>Servicios</h3>
-      Contenedores y stacks de Docker y unidades de systemd: arrancar, parar, reiniciar y ver los logs en vivo.
+      Docker, Docker Compose y systemd, con logs en vivo.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>Web y certificados</h3>
-      Sitios de Caddy, adónde apunta cada uno y cuántos días le quedan a cada certificado TLS.
+      <h3>Web</h3>
+      Sitios y certificados TLS de Caddy.
     </td>
     <td valign="top">
       <h3>Red y seguridad</h3>
-      Puertos abiertos y su alcance, fail2ban, intentos de acceso por SSH, reglas del firewall y Tailscale.
+      Puertos, fail2ban, accesos SSH, firewall y Tailscale.
     </td>
     <td valign="top">
       <h3>Sistema</h3>
-      Procesos, uso de disco por carpeta, paquetes y actualizaciones, timers y tareas de cron.
+      Procesos, disco, paquetes y tareas programadas.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <h3>Archivos</h3>
-      Explorador SFTP: navega, edita, sube arrastrando desde Windows y descarga.
+      Explorador SFTP.
     </td>
     <td valign="top">
       <h3>Terminal</h3>
-      Terminal SSH integrada, con varias pestañas por servidor.
+      Terminal SSH integrada.
     </td>
     <td valign="top">
-      <h3>Varios servidores</h3>
-      Añade todos los que quieras e impórtalos de tu <code>~/.ssh/config</code>. Cambias de uno a otro con <code>Ctrl+1…9</code>.
+      <h3>Multiservidor</h3>
+      Varios servidores e importación desde <code>~/.ssh/config</code>.
     </td>
   </tr>
 </table>
 
-## ✦ Tus servidores, tus datos
+## ✦ Seguridad y privacidad
 
-- **Sin agentes** ni puertos nuevos: Atalaya usa la conexión SSH que ya tienes.
-- **Tu clave privada** se lee desde su ubicación en tu PC y nunca se copia ni se sube.
-- **Nada sale de tu PC:** Atalaya no tiene telemetría ni envía datos a terceros.
-- **Antes de cambiar algo**, te enseña el comando exacto y te pide confirmación. Lo más delicado obliga a escribir el nombre para confirmar.
-- **Modo solo lectura** por servidor, para mirar sin riesgo.
+- Sin agentes ni puertos adicionales en el servidor.
+- La clave privada se usa desde su ubicación local y nunca se copia.
+- Sin telemetría ni envío de datos a terceros.
+- Confirmación previa de cualquier acción que modifique el servidor.
+- Modo de solo lectura por servidor.
 
 ## ✦ Instalación
 
-1. Descarga `Atalaya_x.y.z_x64-setup.exe` desde la **[última versión](../../releases/latest)**.
-2. Ejecútalo. Si ya tenías Atalaya, instálalo encima: se conservan tus servidores y tu historial.
+Descarga `Atalaya_x.y.z_x64-setup.exe` desde la **[última versión](../../releases/latest)** y ejecútalo. Las actualizaciones se instalan encima de la versión anterior.
 
 <details>
-<summary><b>Windows dice «Windows protegió su PC»</b></summary>
+<summary><b>Aviso de Windows SmartScreen</b></summary>
 <br>
-El instalador todavía no está firmado digitalmente, así que SmartScreen avisa la primera vez. Pulsa <b>Más información → Ejecutar de todas formas</b>.
+El instalador no está firmado digitalmente. Si aparece «Windows protegió su PC», pulsa <b>Más información → Ejecutar de todas formas</b>.
 </details>
 
 <details>
 <summary><b>Requisitos</b></summary>
 <br>
 
-- Windows 10 u 11 de 64 bits. Si falta WebView2, el instalador lo descarga.
-- Servidores Linux con SSH y acceso por clave. Si el usuario no es <code>root</code>, necesita <code>sudo</code> sin contraseña (como <code>ubuntu</code> en Oracle Cloud).
+- Windows 10 u 11 de 64 bits.
+- Servidores Linux con acceso SSH por clave. Los usuarios distintos de <code>root</code> necesitan <code>sudo</code> sin contraseña.
 </details>
 
 <br>
 
-<p align="center"><sub>El código fuente no es público; este repositorio solo publica los instaladores.</sub></p>
+<p align="center"><sub>Este repositorio publica únicamente los instaladores.</sub></p>
